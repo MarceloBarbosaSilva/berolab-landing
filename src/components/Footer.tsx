@@ -7,7 +7,6 @@ import {
   Youtube, 
   Github, 
   Linkedin,
-  Mail,
   Heart
 } from 'lucide-react';
 

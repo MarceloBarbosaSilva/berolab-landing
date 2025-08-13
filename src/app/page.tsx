@@ -7,7 +7,6 @@ import {
   Users, 
   Trophy, 
   Zap, 
-  Heart,
   Star,
   Target,
   Play
@@ -377,7 +376,14 @@ const features = [
   }
 ];
 
-function FeatureCard({ feature, index }: { feature: any, index: number }) {
+interface Feature {
+  icon: React.ComponentType<{ className?: string }>;
+  title: string;
+  description: string;
+  emoji: string;
+}
+
+function FeatureCard({ feature, index }: { feature: Feature, index: number }) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 50 }}

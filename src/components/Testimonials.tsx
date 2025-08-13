@@ -73,7 +73,15 @@ export default function Testimonials() {
   );
 }
 
-function TestimonialCard({ testimonial, index }: { testimonial: any, index: number }) {
+interface Testimonial {
+  name: string;
+  role: string;
+  content: string;
+  avatar: string;
+  rating: number;
+}
+
+function TestimonialCard({ testimonial, index }: { testimonial: Testimonial, index: number }) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 50 }}
@@ -96,7 +104,7 @@ function TestimonialCard({ testimonial, index }: { testimonial: any, index: numb
 
         {/* Content */}
         <p className="text-gray-300 text-lg leading-relaxed italic">
-          "{testimonial.content}"
+          &ldquo;{testimonial.content}&rdquo;
         </p>
 
         {/* Author */}
