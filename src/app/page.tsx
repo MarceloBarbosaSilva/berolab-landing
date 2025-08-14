@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { useState, useEffect, useRef } from 'react';
 import Testimonials from '@/components/Testimonials';
+import Projects from '@/components/Projects';
 import Footer from '@/components/Footer';
 
 export default function Home() {
@@ -75,7 +76,7 @@ export default function Home() {
             className="flex items-center space-x-2"
           >
             <div className="text-3xl font-bold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
-              ⚗️ BeroLab
+              💻 Marcelo.dev
             </div>
           </motion.div>
           
@@ -86,7 +87,7 @@ export default function Home() {
             whileTap={{ scale: 0.95 }}
             className="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-6 py-3 rounded-full font-semibold hover:from-purple-700 hover:to-pink-700 transition-all duration-300"
           >
-            Entrar na Lab 🚀
+            Contato 📧
           </motion.button>
         </div>
       </nav>
@@ -107,7 +108,7 @@ export default function Home() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.2 }}
               >
-                BeroLab
+                Marcelo Barbosa
                 <span className="block text-transparent bg-gradient-to-r from-purple-400 via-pink-400 to-yellow-400 bg-clip-text">
                   MUITO LOUCO! 🤯
                 </span>
@@ -119,10 +120,10 @@ export default function Home() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.4 }}
               >
-                O laboratório onde os <span className="text-purple-400 font-bold">criadores digitais</span> mais 
-                <span className="text-pink-400 font-bold"> criativos </span>do Brasil se encontram! 
+                <span className="text-purple-400 font-bold">Desenvolvedor de Software</span> em formação, 
+                <span className="text-pink-400 font-bold"> apaixonado por tecnologia</span> e sempre em busca de novos desafios! 
                 <br />
-                Transforme ideias malucas em <span className="text-yellow-400 font-bold">projetos épicos</span> que todo mundo vai querer usar! 🚀💡
+                Transformando <span className="text-yellow-400 font-bold">café em código</span> e criando soluções que fazem a diferença! ☕💻✨
               </motion.p>
             </div>
 
@@ -133,11 +134,11 @@ export default function Home() {
               className="flex flex-wrap gap-4"
             >
               <button className="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-purple-700 hover:to-pink-700 transition-all duration-300 transform hover:scale-105 shadow-lg">
-                QUERO CRIAR ALGO ÉPICO! 🎨
+                VER MEUS PROJETOS! 💻
               </button>
               
               <button className="border-2 border-purple-400 text-purple-400 px-8 py-4 rounded-full font-bold text-lg hover:bg-purple-400 hover:text-white transition-all duration-300 transform hover:scale-105">
-                Como Funciona a Magia? ✨
+                Vamos Conversar? 💬
               </button>
             </motion.div>
 
@@ -149,11 +150,11 @@ export default function Home() {
             >
               <div className="flex items-center space-x-2">
                 <Star className="text-yellow-400 fill-current" />
-                <span>Avaliação 5.0 ⭐</span>
+                <span>Estudante ADS 📚</span>
               </div>
               <div className="flex items-center space-x-2">
                 <Users className="text-purple-400" />
-                <span>Comunidade ativa 🎯</span>
+                <span>Sempre aprendendo 🚀</span>
               </div>
             </motion.div>
           </motion.div>
@@ -234,7 +235,7 @@ export default function Home() {
                 
                 {/* Overlay com texto divertido */}
                 <div className="absolute bottom-4 left-4 bg-black/70 text-white px-4 py-2 rounded-full text-sm font-bold">
-                  Vibe da BeroLab 🔥✨
+                  Eu quando o código funciona na primeira tentativa 💃🔥
                 </div>
               </div>
               
@@ -283,11 +284,11 @@ export default function Home() {
           className="text-center mb-16"
         >
           <h2 className="text-5xl font-bold text-white mb-6">
-            Por que a BeroLab é <span className="text-purple-400">REVOLUCIONÁRIA</span>? 🌟
+            Por que eu sou <span className="text-purple-400">DIFERENTE</span>? 🌟
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-            Não é só mais um lugar comum para aprender. É um universo completo onde você vai 
-            <span className="text-pink-400 font-bold"> descobrir seu potencial criativo</span> e transformar ideias em realidade!
+            Não sou apenas mais um desenvolvedor. Sou alguém que 
+            <span className="text-pink-400 font-bold"> transforma problemas em soluções</span> e está sempre em busca de aprender algo novo!
           </p>
         </motion.div>
 
@@ -307,10 +308,10 @@ export default function Home() {
           className="bg-gradient-to-r from-purple-600/20 to-pink-600/20 backdrop-blur-sm rounded-3xl p-12 border border-purple-500/30 text-center"
         >
           <h2 className="text-4xl font-bold text-white mb-6">
-            Pronto para <span className="text-yellow-400">CRIAR HISTÓRIA</span> no mundo digital? 🌟
+            Vamos <span className="text-yellow-400">CONSTRUIR ALGO INCRÍVEL</span> juntos? 🤝
           </h2>
           <p className="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
-            Faça parte de uma comunidade incrível de criadores que estão transformando o futuro da tecnologia!
+            Está procurando um desenvolvedor dedicado e sempre disposto a aprender? Vamos conversar sobre seu próximo projeto!
           </p>
           
           <motion.button
@@ -318,15 +319,18 @@ export default function Home() {
             whileTap={{ scale: 0.95 }}
             className="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-12 py-6 rounded-full font-bold text-xl hover:from-purple-700 hover:to-pink-700 transition-all duration-300 shadow-2xl"
           >
-            QUERO FAZER PARTE! 🎨
+            VAMOS CONVERSAR! 💬
           </motion.button>
           
           <div className="mt-6 text-gray-400">
-            <p>🎯 Comunidade exclusiva de criadores</p>
-            <p>✨ Experiência única de aprendizado</p>
+            <p>💻 Desenvolvedor em formação</p>
+            <p>🚀 Sempre em busca de novos desafios</p>
           </div>
         </motion.div>
       </section>
+
+      {/* Projects Section */}
+      <Projects />
 
       {/* Testimonials Section */}
       <Testimonials />
@@ -340,38 +344,38 @@ export default function Home() {
 const features = [
   {
     icon: Code2,
-    title: "Criação na Prática! 💻",
-    description: "Nada de teoria sem fim! Aqui você bota a mão na massa desde o primeiro dia e constrói projetos incríveis.",
+    title: "Desenvolvimento Full Stack 💻",
+    description: "Domínio em C#, HTML, CSS, JavaScript e sempre explorando novas tecnologias para criar soluções completas.",
     emoji: "🔨"
   },
   {
     icon: Rocket,
-    title: "Desafios Épicos 🏃‍♂️",
-    description: "Sprints intensivos onde você vai do zero ao lançamento em tempo recorde. Prepare-se para surpreender!",
-    emoji: "💫"
+    title: "Design Patterns Expert 🏗️",
+    description: "Conhecimento sólido em padrões como Strategy, Facade e outros, criando código limpo e escalável.",
+    emoji: "⚙️"
   },
   {
     icon: Users,
-    title: "Conexões Genuínas 🤝",
-    description: "Encontre pessoas que vibram na mesma frequência! Forme parcerias incríveis e crie projetos juntos.",
-    emoji: "💕"
+    title: "Colaboração e Git 🤝",
+    description: "Experiência com controle de versão, trabalho em equipe e boas práticas de desenvolvimento colaborativo.",
+    emoji: "🔄"
   },
   {
     icon: Trophy,
-    title: "Sistema de Conquistas 🎮",
-    description: "Cada avanço é comemorado! Desbloqueie níveis, ganhe reconhecimento e abra portas para oportunidades únicas.",
-    emoji: "🏆"
+    title: "Sempre Aprendendo 📚",
+    description: "Estudante de ADS com fome de conhecimento, sempre buscando novos desafios e tecnologias.",
+    emoji: "🎯"
   },
   {
     icon: Zap,
-    title: "Aprendizado Acelerado ⚡",
-    description: "Metodologia focada em resultados reais. Você aprende fazendo e vê sua evolução acontecer na velocidade da luz!",
-    emoji: "🚀"
+    title: "Resolução de Problemas ⚡",
+    description: "Capacidade de analisar problemas complexos e criar soluções eficientes e inovadoras.",
+    emoji: "🧠"
   },
   {
     icon: Target,
-    title: "Ideias que Viram Realidade 🎯",
-    description: "Transforme seus pensamentos em projetos concretos com feedback real da comunidade e mentoria especializada.",
+    title: "Projetos Reais 🎯",
+    description: "Do conceito à implementação, transformo ideias em aplicações funcionais que fazem a diferença.",
     emoji: "💡"
   }
 ];

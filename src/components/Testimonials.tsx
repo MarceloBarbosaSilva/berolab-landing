@@ -5,31 +5,31 @@ import { Star, Quote } from 'lucide-react';
 
 const testimonials = [
   {
-    name: "Carlos 'PixelMaster' Oliveira",
-    role: "Designer que virou desenvolvedor full-stack",
-    content: "Nunca imaginei que conseguiria criar meus próprios apps! A BeroLab me mostrou que qualquer um pode aprender e criar coisas incríveis. 🎨",
-    avatar: "🎨",
+    name: "Prof. Anderson Silva",
+    role: "Professor de Programação Orientada a Objetos",
+    content: "Marcelo demonstra excelente compreensão dos conceitos de programação e sempre busca implementar as melhores práticas em seus projetos. Destaque especial para seu domínio em Design Patterns! 🎓",
+    avatar: "👨‍🏫",
     rating: 5
   },
   {
-    name: "Fernanda 'CodeWizard' Almeida",
-    role: "Criadora de 5 projetos em 6 meses",
-    content: "Aqui eu descobri meu potencial criativo! Cada projeto é uma nova aventura e a comunidade sempre está lá para apoiar. 🧙‍♀️",
-    avatar: "🧙‍♀️",
+    name: "Julia Santos",
+    role: "Colega de curso - ADS",
+    content: "Sempre que tenho dúvidas em programação, o Marcelo é uma das primeiras pessoas que procuro. Ele tem uma didática incrível para explicar conceitos complexos de forma simples! 🤝",
+    avatar: "👩‍💻",
     rating: 5
   },
   {
-    name: "Rafael 'TechDreamer' Sousa",
-    role: "Fundador de startup de impacto social",
-    content: "A BeroLab me conectou com pessoas que pensam como eu. Juntos criamos uma solução que está mudando vidas! 🌱",
-    avatar: "🌱",
+    name: "Ricardo Oliveira",
+    role: "Líder de Projeto Acadêmico",
+    content: "Trabalhei com o Marcelo em diversos projetos e sempre me impressiono com sua dedicação e capacidade de resolver problemas. Além disso, é uma pessoa super colaborativa! 🚀",
+    avatar: "👨‍💼",
     rating: 5
   },
   {
-    name: "Beatriz 'InnovaQueen' Martins",
-    role: "Mentora e líder de equipe",
-    content: "Comecei como membra e hoje ajudo outros a realizarem seus sonhos. Ver ideias se transformando em realidade é mágico! ⭐",
-    avatar: "⭐",
+    name: "Ana Costa",
+    role: "Coordenadora do Curso ADS",
+    content: "O Marcelo é um exemplo de aluno dedicado e proativo. Sempre participativo nas aulas e com uma sede de conhecimento admirável. Certeza que será um excelente profissional! ⭐",
+    avatar: "👩‍🎓",
     rating: 5
   }
 ];
@@ -44,10 +44,10 @@ export default function Testimonials() {
         className="text-center mb-16"
       >
         <h2 className="text-5xl font-bold text-white mb-6">
-          O que os <span className="text-purple-400">Criadores</span> estão dizendo? 💬
+          O que <span className="text-purple-400">Colegas</span> falam sobre mim? 💬
         </h2>
         <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-          Histórias reais de pessoas que transformaram suas vidas através da criatividade e tecnologia
+          Feedback de professores, colegas de curso e pessoas com quem já trabalhei
         </p>
       </motion.div>
 
@@ -64,10 +64,10 @@ export default function Testimonials() {
         viewport={{ once: true }}
         className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8"
       >
-        <StatCard number="1000+" label="Criadores Ativos" emoji="👥" />
-        <StatCard number="300+" label="Projetos Lançados" emoji="🚀" />
-        <StatCard number="95%" label="Taxa de Satisfação" emoji="⭐" />
-        <StatCard number="25+" label="Parcerias Formadas" emoji="🤝" />
+        <StatCard number="18+" label="Repositórios no GitHub" emoji="📁" />
+        <StatCard number="3+" label="Linguagens Dominadas" emoji="💻" />
+        <StatCard number="100%" label="Dedicação aos Estudos" emoji="📚" />
+        <StatCard number="∞" label="Vontade de Aprender" emoji="🚀" />
       </motion.div>
     </section>
   );

@@ -24,14 +24,14 @@ export default function Footer() {
               viewport={{ once: true }}
               className="flex items-center space-x-2"
             >
-              <div className="text-3xl font-bold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
-                ⚗️ BeroLab
-              </div>
+                          <div className="text-3xl font-bold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+              💻 Marcelo.dev
+            </div>
             </motion.div>
             
             <p className="text-gray-400 text-sm leading-relaxed">
-              O laboratório de criatividade digital do Brasil. 
-              Conectando mentes criativas e transformando ideias em realidade desde 2024! 🚀
+              Desenvolvedor de Software em formação, apaixonado por tecnologia e sempre em busca de novos desafios. 
+              Transformando café em código desde 2024! ☕💻
             </p>
 
             <div className="flex space-x-4">
@@ -49,11 +49,11 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Product Links */}
+          {/* Skills Links */}
           <div className="space-y-6">
-            <h3 className="text-white font-bold text-lg">Produto 🛠️</h3>
+            <h3 className="text-white font-bold text-lg">Skills 💻</h3>
             <ul className="space-y-3">
-              {productLinks.map((link, index) => (
+              {skillsLinks.map((link, index) => (
                 <motion.li 
                   key={index}
                   initial={{ opacity: 0, x: -20 }}
@@ -61,23 +61,20 @@ export default function Footer() {
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
                 >
-                  <a 
-                    href={link.url} 
-                    className="text-gray-400 hover:text-purple-400 transition-colors duration-300 text-sm flex items-center space-x-2"
-                  >
+                  <div className="text-gray-400 text-sm flex items-center space-x-2">
                     <span>{link.emoji}</span>
                     <span>{link.name}</span>
-                  </a>
+                  </div>
                 </motion.li>
               ))}
             </ul>
           </div>
 
-          {/* Community Links */}
+          {/* Interests Links */}
           <div className="space-y-6">
-            <h3 className="text-white font-bold text-lg">Comunidade 🤝</h3>
+            <h3 className="text-white font-bold text-lg">Interesses 🎯</h3>
             <ul className="space-y-3">
-              {communityLinks.map((link, index) => (
+              {interestsLinks.map((link, index) => (
                 <motion.li 
                   key={index}
                   initial={{ opacity: 0, x: -20 }}
@@ -85,23 +82,20 @@ export default function Footer() {
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
                 >
-                  <a 
-                    href={link.url} 
-                    className="text-gray-400 hover:text-purple-400 transition-colors duration-300 text-sm flex items-center space-x-2"
-                  >
+                  <div className="text-gray-400 text-sm flex items-center space-x-2">
                     <span>{link.emoji}</span>
                     <span>{link.name}</span>
-                  </a>
+                  </div>
                 </motion.li>
               ))}
             </ul>
           </div>
 
-          {/* Newsletter */}
+          {/* Contact */}
           <div className="space-y-6">
-            <h3 className="text-white font-bold text-lg">Stay Updated 📬</h3>
+            <h3 className="text-white font-bold text-lg">Vamos Conversar? 💬</h3>
             <p className="text-gray-400 text-sm">
-              Receba as melhores dicas de indie hacking direto no seu email!
+              Tem algum projeto em mente? Vamos criar algo incrível juntos!
             </p>
             
             <motion.div
@@ -110,18 +104,17 @@ export default function Footer() {
               viewport={{ once: true }}
               className="space-y-3"
             >
-              <input
-                type="email"
-                placeholder="seu@email.com"
-                className="w-full px-4 py-3 bg-purple-900/30 border border-purple-500/30 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-purple-400 transition-colors duration-300"
-              />
-              <motion.button
+              <motion.a
+                href="mailto:marcelao61.mbs@gmail.com"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white py-3 rounded-lg font-semibold hover:from-purple-700 hover:to-pink-700 transition-all duration-300"
+                className="w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white py-3 rounded-lg font-semibold hover:from-purple-700 hover:to-pink-700 transition-all duration-300 block text-center"
               >
-                Assinar 🚀
-              </motion.button>
+                Enviar Email 📧
+              </motion.a>
+              <p className="text-gray-500 text-xs text-center">
+                Sempre aberto a novas oportunidades!
+              </p>
             </motion.div>
           </div>
         </div>
@@ -135,9 +128,9 @@ export default function Footer() {
               viewport={{ once: true }}
               className="text-gray-400 text-sm flex items-center space-x-2"
             >
-              <span>© 2024 BeroLab. Feito com</span>
+              <span>© 2024 Marcelo Barbosa Silva. Feito com</span>
               <Heart className="w-4 h-4 text-red-400 fill-current" />
-              <span>e muito ☕ pelo time de hackers.</span>
+              <span>e muito ☕ por um desenvolvedor apaixonado.</span>
             </motion.p>
 
             <motion.div
@@ -176,25 +169,23 @@ export default function Footer() {
 }
 
 const socialLinks = [
-  { icon: Instagram, url: "#", name: "Instagram" },
-  { icon: Twitter, url: "#", name: "Twitter" },
-  { icon: Youtube, url: "#", name: "YouTube" },
-  { icon: Github, url: "#", name: "GitHub" },
-  { icon: Linkedin, url: "#", name: "LinkedIn" }
+  { icon: Github, url: "https://github.com/MarceloBarbosaSilva", name: "GitHub" },
+  { icon: Twitter, url: "https://x.com/barbosa_marcel0", name: "Twitter" },
+  { icon: Linkedin, url: "https://linkedin.com/in/mabarbosasilva", name: "LinkedIn" }
 ];
 
-const productLinks = [
-  { name: "Plataforma", url: "#", emoji: "🖥️" },
-  { name: "Desafios", url: "#", emoji: "🎯" },
-  { name: "Conquistas", url: "#", emoji: "🏆" },
-  { name: "Projetos", url: "#", emoji: "🚀" },
-  { name: "Mentoria", url: "#", emoji: "🧠" }
+const skillsLinks = [
+  { name: "C# & .NET", emoji: "🔷" },
+  { name: "HTML & CSS", emoji: "🎨" },
+  { name: "JavaScript", emoji: "⚡" },
+  { name: "Design Patterns", emoji: "🏗️" },
+  { name: "Git & GitHub", emoji: "🔄" }
 ];
 
-const communityLinks = [
-  { name: "Discord", url: "#", emoji: "💬" },
-  { name: "Forum", url: "#", emoji: "💭" },
-  { name: "Eventos", url: "#", emoji: "🎉" },
-  { name: "Blog", url: "#", emoji: "📝" },
-  { name: "Podcast", url: "#", emoji: "🎙️" }
+const interestsLinks = [
+  { name: "Desenvolvimento Web", emoji: "🌐" },
+  { name: "Arquitetura de Software", emoji: "🏛️" },
+  { name: "Novas Tecnologias", emoji: "🚀" },
+  { name: "Open Source", emoji: "💡" },
+  { name: "Aprendizado Contínuo", emoji: "📚" }
 ];

@@ -1,16 +1,16 @@
-# 🚀 BeroLab Landing Page
+# 💻 Marcelo Barbosa Silva - Portfolio
 
-Uma landing page super criativa e chamativa para a BeroLab - A incubadora dos indie hackers brasileiros! 
+Portfólio pessoal super criativo e moderno para mostrar minhas habilidades como Desenvolvedor de Software em formação!
 
 ## ✨ Features
 
-- 🎮 **Design Gamificado**: Interface moderna com elementos de gaming
+- 🎮 **Design Moderno**: Interface inovadora com elementos visuais incríveis
 - 🎨 **Animações Fluidas**: Usando Framer Motion para transições suaves
-- 🔥 **Elementos Gen Z**: Memes, emojis e linguagem atual
+- 🔥 **Elementos Criativos**: Emojis, linguagem jovem e personalidade única
 - 📱 **Totalmente Responsivo**: Funciona perfeitamente em todos os dispositivos
 - ⚡ **Performance Otimizada**: Next.js + TypeScript + Tailwind CSS
-- 🎭 **Video do Banguela**: Integração com o vídeo dançando (do YouTube)
-- 🌈 **Efeitos Visuais**: Gradientes, blur effects e animações de hover
+- 🎭 **Video Divertido**: "Eu quando o código funciona na primeira tentativa" 😄
+- 🌈 **Efeitos Visuais**: Gradientes roxos/rosas e animações de hover
 
 ## 🛠️ Tecnologias
 
@@ -38,36 +38,36 @@ Uma landing page super criativa e chamativa para a BeroLab - A incubadora dos in
    http://localhost:3000
    ```
 
-## 📱 Seções da Landing Page
+## 📱 Seções do Portfólio
 
 ### 🎯 Hero Section
-- Logo da BeroLab com emoji ⚗️
-- Título chamativo com gradientes
-- Vídeo do Banguela dançando (integração YouTube)
-- CTAs principais
-- Social proof
+- Logo Marcelo.dev com emoji 💻
+- Apresentação pessoal com gradientes
+- Vídeo divertido (Banguela dançando)
+- CTAs para projetos e contato
+- Status de estudante ADS
 
-### 🔥 Features Section
-- 6 cards interativos com animações
-- Emojis e linguagem Gen Z
+### 🔥 Skills Section
+- 6 cards com minhas habilidades
+- C#, JavaScript, Design Patterns, etc.
 - Hover effects e micro-animações
 
-### 🗣️ Testimonials
-- Depoimentos de hackers fictícios
-- Avatars em emoji
-- Estatísticas da comunidade
+### 🚀 Projects Section
+- Projetos do meu GitHub
+- Links diretos para repositórios
+- Tecnologias utilizadas
+- Status dos projetos
 
-### 💰 Pricing
-- Plano único vitalício
-- Design de card gamificado
-- Bônus e garantias
-- Social proof com avatars
+### 🗣️ Testimonials
+- Depoimentos de professores e colegas
+- Avatars em emoji
+- Estatísticas pessoais (repositórios, linguagens, etc.)
 
 ### 📬 Footer
-- Links da comunidade
-- Newsletter signup
-- Social media links
-- Easter egg escondido!
+- Links sociais (GitHub, LinkedIn, Twitter)
+- Skills e interesses
+- Contato direto por email
+- Informações pessoais
 
 ## 🎨 Customizações
 
